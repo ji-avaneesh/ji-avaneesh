@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me: 
 👋 Hello! I’m a passionate learner with a strong interest in technology and software development.<br>💻 I enjoy working on coding, problem-solving, and building practical projects that improve my skills.<br>📚 Currently, I’m focused on learning new concepts, tools, and best practices in development.<br>🌱 I believe continuous learning and hands-on practice are the keys to growth in the tech field.<br>🔧 I like exploring how things work and improving them step by step.<br>🤝 I’m open to collaboration, teamwork, and contributing to meaningful projects.<br>🚀 My goal is to become a skilled developer and work on real-world problems.<br>⚡ I value consistency, discipline, and learning from mistakes.<br>🧠 Curious by nature, I’m always ready to learn something new.<br>✨ Let’s connect, learn, and build something impactful together!
 
 
